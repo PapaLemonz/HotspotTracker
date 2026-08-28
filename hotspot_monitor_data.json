@@ -1,0 +1,18 @@
+{
+  "today_date": "2026-08-28",
+  "today_download": 23155252.89304556,
+  "today_upload": 4957860.50334942,
+  "session_download": 23405130,
+  "session_upload": 5000631,
+  "selected_adapter": "Wi-Fi",
+  "window_position": [
+    1701,
+    2
+  ],
+  "adapter_stats": {
+    "Wi-Fi": [
+      600213862,
+      2621343706
+    ]
+  }
+}
